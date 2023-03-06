@@ -12,8 +12,8 @@ In the retrospective meeting, the team has a discussion about those results.
 
 ### Sprint 1
 
-| Day           | Ana   | Enrique  | Ezequiel    | Gonzalo  |  Ismael| 
+| Day           | Ana           | Enrique        | Ezequiel      | Gonzalo       |    Ismael      | 
 | ------------- | ------------- | -------------  | ------------- | ------------- | -------------  |
-|04/03/23       |  :smiley:     |   😨          |               |               |                |
+|04/03/23       |  :smiley:     |      😨       |               |               |                |
 |07/03/23       |               |               |                |                |               |
 
