@@ -18,5 +18,6 @@ In the retrospective meeting, the team has a discussion about those results.
 |03/03/23| :smiley:           | :smiley:   |   :worried:  |          |         |
 |04/03/23|:smiley: |:smiley: |:smiley:      | :worried:|:smiley: |
 |06/03/23|:neutral_face: |:smiley: |:smiley:      | 😐 |:smiley: |
+|07/03/23|:smiley: | |      |  | |
 
 
