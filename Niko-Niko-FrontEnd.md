@@ -15,5 +15,6 @@ In the retrospective meeting, the team has a discussion about those results.
 | Day           | Ana           | Enrique        | Ezequiel      | Gonzalo       |    Ismael      | 
 | ------------- | ------------- | -------------  | ------------- | ------------- | -------------  |
 |04/03/23       |  :smiley:     |             |       😨        |               |        😟         |
-|07/03/23       |               |               |                |                |               |
+|06/03/23       |               |       😨     |                |                |               |
+|07/03/23       |               |:neutral_face:|                |                |               |
 
