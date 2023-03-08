@@ -18,5 +18,5 @@ In the retrospective meeting, the team has a discussion about those results.
 |04/03/23       |😃            |😐              |😨            |😐             |      😟       |
 |06/03/23       |😨            |😨              |😨            |😨             |      😐       |
 |07/03/23       |😐            |😐              |😐            |😐             |      😃       |
-|07/03/23       |😐            |😐              |😐            |😐             |      😃       |
+|07/03/23       |            |              |😐            |             |             |
 
