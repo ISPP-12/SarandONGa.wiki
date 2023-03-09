@@ -17,6 +17,7 @@ In the retrospective meeting, the team has a discussion about those results.
 | ------------- | ------------- | -------------  | ------------- | ------------- | -------------  |
 |04/03/23|:neutral_face: |:smiley: |:neutral_face:| :worried:|:smiley: |
 |07/03/23|:fearful: |:smiley: |:worried:| :worried:|:worried: |
+|09/03/23|:worried: |:neutral_face: |:neutral_face:| :fearful:|:neutral_face: |
 
 
 
