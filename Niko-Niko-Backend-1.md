@@ -15,9 +15,9 @@ In the retrospective meeting, the team has a discussion about those results.
 
 | Day           | Jaime Borrego  | Antonio Campos |  Ivan Moreno  | Marta Reyes   | Alejandro Sánchez | 
 | ------------- | -------------  | -------------  | ------------- | ------------- | -------------     |
-|03/03/23       | :smiley:       | :smiley:       |   :worried:   |  😃              |                   |
+|03/03/23       | :smiley:       | :smiley:       |   :worried:   |  😃           |:smiley:           |
 |04/03/23       |:smiley:        |:smiley:        |:smiley:       | :worried:     |:smiley:           |
 |06/03/23       |:neutral_face:  |:smiley:        |:smiley:       | 😐            |:smiley:           |
-|07/03/23       |:smiley:        |:smiley:        |  :smiley:      |😐               |                   |
-|11/03/23       |:smiley:        |:worried:       |  :worried:     |  :smiley:             | 😐                |
-|13/03/23       |:smiley:        | 😐             |  :worried:             | :smiley:              | 😐                |
+|07/03/23       |:smiley:        |:smiley:        |  :smiley:     |😐             | 😐                |
+|11/03/23       |:smiley:        |:worried:       |  :worried:    |  :smiley:     | 😐                |
+|13/03/23       |:smiley:        | 😐             |  :worried:    | :smiley:      | 😐                |
