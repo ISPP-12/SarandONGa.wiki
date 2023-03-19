@@ -21,3 +21,6 @@ In the retrospective meeting, the team has a discussion about those results.
 |07/03/23       |:smiley:        |:smiley:        |  :smiley:     |😐             | 😐                |
 |11/03/23       |:smiley:        |:worried:       |  :worried:    |  :smiley:     | 😐                |
 |13/03/23       |:smiley:        | 😐             |  :worried:    | :smiley:      | 😐                |
+|16/03/23       |        |             |     | :smiley:      |                |
+|17/03/23       |        |              |      | :smiley:      |               |
+|18/03/23       |      |              |      | :smiley:      |                 |
