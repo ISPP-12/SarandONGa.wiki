@@ -20,6 +20,11 @@ In the retrospective meeting, the team has a discussion about those results.
 |09/03/23|:worried: |:neutral_face: |:neutral_face:| :fearful:|:neutral_face: |
 |11/03/23|:fearful: |:neutral_face: |:neutral_face:| :worried:|:worried: |
 |14/03/23|:neutral_face: |:smiley:|:smiley:| :neutral_face: |:neutral_face: |
+
+### Sprint 2
+
+| Day           | Tomás Camero  | Juan Salado | Rafael Sanabria   | Jaime Moscoso   | Miguel Romero | 
+| ------------- | ------------- | -------------  | ------------- | ------------- | -------------  |
 |16/03/23|:neutral_face: |:smiley:|:neutral_face:| :smiley:  |:neutral_face: |
 |18/03/23|:smiley:|:smiley: |:neutral_face: | :smiley:|:smiley:|
 |20/03/23|:neutral_face:||:neutral_face: | :smiley:|:neutral_face:|
