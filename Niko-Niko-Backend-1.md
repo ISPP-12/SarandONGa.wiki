@@ -18,10 +18,10 @@ In the retrospective meeting, the team has a discussion about those results.
 |03/03/23       | :smiley:       | :smiley:       |   :worried:   |  😃           |:smiley:           |
 |04/03/23       |:smiley:        |:smiley:        |:smiley:       | :worried:     |:smiley:           |
 |06/03/23       |:neutral_face:  |:smiley:        |:smiley:       | 😐            |:smiley:           |
-|07/03/23       |:smiley:        |:smiley:        |  :smiley:     |😐             | 😐                |
-|11/03/23       |:smiley:        |:worried:       |  :worried:    |  :smiley:     | 😐                |
-|13/03/23       |:smiley:        | 😐             |  :worried:    | :smiley:      | 😐                |
-|16/03/23       |  :smiley:      |   :smiley:          |  :smiley:   | :smiley:      |                |
-|17/03/23       |  :smiley:      |   :smiley:           | 😐      | :smiley:      |               |
-|18/03/23       |  :smiley:    |    :smiley:          |   😃   | :smiley:      |                 |
-|19/03/23       |  :neutral_face:    |      :neutral_face:        | 😐      | :smiley:      |                 |
+|07/03/23       |:smiley:        |:smiley:        |  :smiley:     |😐             |:neutral_face:     |
+|11/03/23       |:smiley:        |:worried:       |  :worried:    |  :smiley:     |:neutral_face:     |
+|13/03/23       |:smiley:        | 😐             |  :worried:    | :smiley:      |:neutral_face:     |
+|16/03/23       |  :smiley:      |   :smiley:     |  :smiley:     | :smiley:      |:neutral_face:     |
+|17/03/23       |  :smiley:      |   :smiley:     | 😐            | :smiley:      |:neutral_face:     |
+|18/03/23       |  :smiley:      |    :smiley:    |   😃          | :smiley:      |:neutral_face:     |
+|19/03/23       |:neutral_face:  |:neutral_face:  | 😐            | :smiley:      |:neutral_face:     |
