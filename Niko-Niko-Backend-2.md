@@ -30,7 +30,7 @@ In the retrospective meeting, the team has a discussion about those results.
 |20/03/23|:neutral_face:|:neutral_face: |:neutral_face: | :smiley:|:neutral_face:|
 |23/03/23|:neutral_face:|:neutral_face: | :neutral_face: | :neutral_face: |:smiley:|
 |25/03/23|:smiley:|:smiley: | :smiley: | :neutral_face: |:neutral_face:|
-
+|27/03/23|:neutral_face:|:smiley: | :neutral_face: | :smiley: |:neutral_face:|
 
 
 
