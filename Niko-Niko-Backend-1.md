@@ -29,7 +29,7 @@ In the retrospective meeting, the team has a discussion about those results.
 |21/03/23       |:neutral_face:  | :smiley:       |                |  😐            |                    |
 |22/03/23       |:neutral_face:  | :smiley:       |                |  😐            |                    |
 |24/03/23       |:worried:       |  :smiley:      |                |  😐            |                    |
-|25/03/23       |                |  :smiley:      |                | :worried:    |                    |
-|26/03/23       |       |                |                | :worried:             |                    |
-|27/03/23       |       |                |                |  :smiley:            |                    |
-|28/03/23       |      |                |                |  :worried:            |                    |
+|25/03/23       | :neutral_face: |  :smiley:      |                | :worried:    |                    |
+|26/03/23       | :neutral_face: |                |                | :worried:             |                    |
+|27/03/23       | :worried:      |                |                |  :smiley:            |                    |
+|28/03/23       | :worried:      |                |                |  :worried:            |                    |
