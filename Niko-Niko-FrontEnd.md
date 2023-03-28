@@ -25,6 +25,6 @@ In the retrospective meeting, the team has a discussion about those results.
 |15/03/23       |😟            |😐              |😐            |😟             |😟             |
 |19/03/23       |😐            |😐              |😃            |😟             |😃             |
 |20/03/23       |😐            |😐              |😐            |😟             |😃             |
-|20/03/23       |😐            |⬜              |😃            |⬜             |⬜             |
+|20/03/23       |😐            |⬜              |😃            |😟             |⬜             |
 
 
