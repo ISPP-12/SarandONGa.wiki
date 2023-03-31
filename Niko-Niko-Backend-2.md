@@ -32,6 +32,13 @@ In the retrospective meeting, the team has a discussion about those results.
 |25/03/23|:smiley:|:smiley: | :smiley: | :neutral_face: |:neutral_face:|
 |27/03/23|:neutral_face:|:smiley: | :neutral_face: | :smiley: |:neutral_face:|
 
+### Sprint 3
+
+| Day           | Tomás Camero  | Juan Salado | Rafael Sanabria   | Jaime Moscoso   | Miguel Romero | 
+| ------------- | ------------- | -------------  | ------------- | ------------- | -------------  |
+|30/03/23|:smiley: |:smiley:|:neutral_face:| :smiley:  |:neutral_face: |
+
+
 
 
 
