@@ -12,7 +12,7 @@ In the retrospective meeting, the team has a discussion about those results.
 
 ⬜ (Empty)
 
-### Sprint 1
+### Sprint 1 & 2
 
 | Day           | Ana           | Enrique        | Ezequiel      | Gonzalo       |    Ismael      | 
 | ------------- | ------------- | -------------  | ------------- | ------------- | -------------  |
@@ -27,5 +27,13 @@ In the retrospective meeting, the team has a discussion about those results.
 |20/03/23       |😐            |😐              |😐            |😟             |😃             |
 |26/03/23       |😃            |😃             |😃            |😟             | 😃            |
 |28/03/23       |😃            |😃             |😃            |😟             | 😃            |
+
+### Sprint 3
+
+| Day           | Ana           | Enrique        | Ezequiel      | Gonzalo       |    Ismael      | 
+| ------------- | ------------- | -------------  | ------------- | ------------- | -------------  |
+|01/04/23       |     ⬜        |      ⬜       |⬜            |⬜             | 😃              |
+|02/04/23       |⬜            |⬜              |⬜            |⬜             | 😃              |
+
 
 
