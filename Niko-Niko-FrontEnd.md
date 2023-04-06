@@ -32,8 +32,8 @@ In the retrospective meeting, the team has a discussion about those results.
 
 | Day           | Ana           | Enrique        | Ezequiel      | Gonzalo       |    Ismael      | 
 | ------------- | ------------- | -------------  | ------------- | ------------- | -------------  |
-|01/04/23       |     ⬜        |      ⬜       |⬜            |⬜             | 😃              |
-|02/04/23       |⬜            |⬜              |⬜            |⬜             | 😃              |
+|01/04/23       |    😃        |      ⬜       |⬜            |⬜             | 😃              |
+|02/04/23       |😃            |⬜              |⬜            |⬜             | 😃              |
 
 
 
