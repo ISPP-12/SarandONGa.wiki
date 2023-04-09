@@ -37,7 +37,7 @@ In the retrospective meeting, the team has a discussion about those results.
 | Day           | Tomás Camero  | Juan Salado | Rafael Sanabria   | Jaime Moscoso   | Miguel Romero | 
 | ------------- | ------------- | -------------  | ------------- | ------------- | -------------  |
 |30/03/23|:smiley: |:smiley:|:neutral_face:| :smiley:  |:neutral_face: |
-
+|09/04/23|:smiley: |:neutral_face:| | :smiley:  |:neutral_face: |
 
 
 
