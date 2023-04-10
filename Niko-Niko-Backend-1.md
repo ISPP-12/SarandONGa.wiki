@@ -30,6 +30,6 @@ In the retrospective meeting, the team has a discussion about those results.
 |22/03/23       |:neutral_face:  | :smiley:       |               |  😐           |:neutral_face:     |
 |24/03/23       |:worried:       |  :smiley:      |               |  😐           |:neutral_face:     |
 |25/03/23       | :neutral_face: |  :smiley:      |               | :worried:     |:neutral_face:     |
-|26/03/23       | :neutral_face: |                |               | :worried:     |:neutral_face:     |
-|27/03/23       | :worried:      |                |               |  :smiley:     |:worried:          |
-|28/03/23       | :worried:      |                |               |  :worried:    |:worried:          |
+|26/03/23       | :neutral_face: |   :smiley:              |               | :worried:     |:neutral_face:     |
+|27/03/23       | :worried:      |  :smiley:               |               |  :smiley:     |:worried:          |
+|28/03/23       | :worried:      |   :smiley:              |               |  :worried:    |:worried:          |
