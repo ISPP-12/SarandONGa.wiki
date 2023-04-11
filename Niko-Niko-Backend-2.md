@@ -38,6 +38,7 @@ In the retrospective meeting, the team has a discussion about those results.
 | ------------- | ------------- | -------------  | ------------- | ------------- | -------------  |
 |30/03/23|:smiley: |:smiley:|:neutral_face:| :smiley:  |:neutral_face: |
 |09/04/23|:smiley: |:neutral_face:| :smiley: | :smiley:  |:neutral_face: |
+|11/04/23| ||  |   |:neutral_face: |
 
 
 
