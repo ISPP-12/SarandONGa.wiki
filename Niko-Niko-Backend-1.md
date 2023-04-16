@@ -33,19 +33,19 @@ In the retrospective meeting, the team has a discussion about those results.
 |26/03/23       | :neutral_face: |  :neutral_face:  |               | :worried:     |:neutral_face:     |
 |27/03/23       | :worried:      | :neutral_face:   |               |  :smiley:     |:worried:          |
 |28/03/23       | :worried:      |   :worried:    |               |  :worried:    |:worried:          |
-|30/03/23       | :smiley:      |       |               |  😐    |          |
-|31/03/23       | :smiley:      |       |               |  😐    |          |
-|01/04/23       | :smiley:      |       |               |   😐   |          |
-|02/04/23       | :smiley:      |       |               |   😐   |          |
-|03/04/23       | :neutral_face:      |       |               |  😐    |          |
-|06/04/23       | :neutral_face:      |       |               |   😐   |          |
-|07/04/23       | :smiley:      |       |               |  😐    |          |
-|08/04/23       | :neutral_face:      |       |               |    😐  |          |
-|09/04/23       | :neutral_face:      |       |               |    😐  |          |
-|10/04/23       | :smiley:      |       |               |   😐   |          |
-|11/04/23       | :smiley:      |       |               |   😐   |          |
-|12/04/23       |     |       |               |   :smiley:  |          |
-|13/04/23       |       |       |               |   😐   |          |
-|14/04/23       |      |       |               |   :smiley:   |          |
-|15/04/23       |      |       |               |   😐   |          |
-|16/04/23       |       |       |               |  :smiley:   |          |
+|30/03/23       | :smiley:      | :smiley:      |               |  😐    |          |
+|31/03/23       | :smiley:      | :smiley:      |               |  😐    |          |
+|01/04/23       | :smiley:      |  :smiley:     |               |   😐   |          |
+|02/04/23       | :smiley:      |  :smiley:     |               |   😐   |          |
+|03/04/23       | :neutral_face:      |    :smiley:   |               |  😐    |          |
+|06/04/23       | :neutral_face:      |  :smiley:     |               |   😐   |          |
+|07/04/23       | :smiley:      |   :smiley:    |               |  😐    |          |
+|08/04/23       | :neutral_face:      |  :smiley:     |               |    😐  |          |
+|09/04/23       | :neutral_face:      |  :smiley:     |               |    😐  |          |
+|10/04/23       | :smiley:      |  :smiley:     |               |   😐   |          |
+|11/04/23       | :smiley:      | :smiley:      |               |   😐   |          |
+|12/04/23       |     | :smiley:      |               |   :smiley:  |          |
+|13/04/23       |       |  :smiley:     |               |   😐   |          |
+|14/04/23       |      |  :neutral_face:     |               |   :smiley:   |          |
+|15/04/23       |      |  :neutral_face:     |               |   😐   |          |
+|16/04/23       |       |  :neutral_face:     |               |  :smiley:   |          |
