@@ -35,6 +35,12 @@ In the retrospective meeting, the team has a discussion about those results.
 |01/04/23       |    😃        |     😟       |    😃            |😟             | 😃              |
 |02/04/23       |😃            |😟              |    😃            |😨             | 😃              |
 |10/04/23       | 😃           |😨              |    😐            |⬜             | 😟              |
+|13/04/23       | 😐           |⬜              |    ⬜            |⬜             | ⬜              |
+|14/04/23       | 😟           |⬜             |    ⬜            |⬜             | ⬜              |
+|15/04/23       | 😐          |⬜              |    ⬜            |⬜             | ⬜              |
+
+
+
 
 
 
