@@ -43,6 +43,9 @@ In the retrospective meeting, the team has a discussion about those results.
 |08/04/23       | :neutral_face:      |       |               |    😐  |          |
 |09/04/23       | :neutral_face:      |       |               |    😐  |          |
 |10/04/23       | :smiley:      |       |               |   😐   |          |
-|10/04/23       | :smiley:      |       |               |   😐   |          |
-|10/04/23       | :smiley:      |       |               |   😐   |          |
-|10/04/23       | :smiley:      |       |               |   😐   |          |
+|11/04/23       | :smiley:      |       |               |   😐   |          |
+|12/04/23       |     |       |               |   :smiley:  |          |
+|13/04/23       |       |       |               |   😐   |          |
+|14/04/23       |      |       |               |   :smiley:   |          |
+|15/04/23       |      |       |               |   😐   |          |
+|16/04/23       |       |       |               |  :smiley:   |          |
