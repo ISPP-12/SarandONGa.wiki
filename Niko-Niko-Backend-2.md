@@ -40,6 +40,7 @@ In the retrospective meeting, the team has a discussion about those results.
 |09/04/23|:smiley: |:neutral_face:| :smiley: | :smiley:  |:neutral_face: |
 |11/04/23|:neutral_face:|:neutral_face:|:smiley:|:smiley: |:neutral_face: |
 |15/04/23|:fearful:|:neutral_face:|:smiley:|:smiley:|:worried:|
+|17/04/23|:worried:|:neutral_face:|:worried:|:neutral_face:|:worried:|
 
 
 
